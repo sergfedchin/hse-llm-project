@@ -1,0 +1,11 @@
+.*
+__*__
+data/
+*.md
+!Отчет по рубежному контролю.md
+!README.md
+!.gitignore
+!.python-version
+!__init__.py
+testing/baseline*
+testing/rag_engine
